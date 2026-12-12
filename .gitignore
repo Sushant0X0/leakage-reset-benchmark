@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+analysis/*.json
+analysis/*.txt
+analysis/*.log
+analysis/*.npz
+figures/
